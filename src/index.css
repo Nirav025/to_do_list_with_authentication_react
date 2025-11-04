@@ -1,0 +1,363 @@
+/* navbar css */
+
+.custom-navbar {
+  background: linear-gradient(135deg, #5b2be0, #ff6ec7);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 0.8rem 1.2rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  letter-spacing: 0.6px;
+  color: #fff !important;
+  text-shadow: 0 0 4px rgba(0, 0, 0, 0.2);
+}
+
+.nav-link {
+  color: #ffffffcc !important;
+  font-weight: 500;
+  margin: 0 10px;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #fff !important;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.user-info {
+  text-align: right;
+  font-size: 0.9rem;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 4px 10px;
+  border-radius: 8px;
+  backdrop-filter: blur(5px);
+}
+
+.logout-btn {
+  color: #fff;
+  font-size: 1.4rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+  color: #ff4d6d;
+  transform: scale(1.15);
+}
+
+
+
+/* footer css */
+
+.footer {
+  background: linear-gradient(135deg, #5b2be0, #ff6ec7);
+  color: #fff;
+  text-align: center;
+  padding: 12px 0;
+  width: 100%;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.dev-name {
+  font-weight: 600;
+  color: #ffe9f9;
+  text-shadow: 0 0 4px rgba(255, 255, 255, 0.3);
+}
+
+.footer p {
+  margin: 0;
+}
+
+
+/* add form */
+
+
+.task-container {
+  min-height: 85vh;
+  background-color: #f2f3f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.task-form {
+  background: #ffffff;
+  width: 100%;
+  max-width: 460px;
+  border-radius: 12px;
+  border: 1px solid #e2e2e2;
+ 
+}
+
+.form-title {
+  font-weight: 600;
+  color: #333;
+}
+
+.custom-select,
+.custom-input {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  color: #333;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.custom-select:focus,
+.custom-input:focus {
+  border-color: #b35bff;
+  box-shadow: 0 0 4px rgba(91, 43, 224, 0.3);
+}
+
+.custom-btn {
+  background: linear-gradient(135deg, #5b2be0, #ff6ec7);
+  color: #fff;
+  font-weight: 600;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.custom-btn:hover {
+  background: linear-gradient(135deg, #643be9, #ff4da6);
+  transform: scale(1.03);
+  box-shadow: 0 4px 10px rgba(255, 110, 199, 0.3);
+}
+
+
+
+/* signup css */
+
+.signup-container {
+  min-height: 85vh;
+  background-color: #f2f3f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.signup-form {
+  background: #ffffff;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 12px;
+  border: 1px solid #e2e2e2;
+}
+
+.form-title {
+  font-weight: 600;
+  color: #333;
+}
+
+.custom-input {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  color: #333;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.custom-input:focus {
+  border-color: #b35bff;
+  box-shadow: 0 0 4px rgba(91, 43, 224, 0.3);
+}
+
+.custom-btn {
+  background: linear-gradient(135deg, #5b2be0, #ff6ec7);
+  color: #fff;
+  font-weight: 600;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.custom-btn:hover {
+  transform: scale(1.03);
+  background: linear-gradient(135deg, #643be9, #ff4da6);
+}
+
+.custom-btn-outline {
+  background: #fff;
+  border: 2px solid #5b2be0;
+  color: #5b2be0;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.custom-btn-outline:hover {
+  background: #5b2be0;
+  color: #fff;
+}
+
+
+/* sign in css */
+
+.signin-container {
+  min-height: 85vh;
+  background-color: #f2f3f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.signin-form {
+  background: #ffffff;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 12px;
+  border: 1px solid #e2e2e2;
+}
+
+.form-title {
+  font-weight: 600;
+  color: #333;
+}
+
+.custom-input {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  color: #333;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.custom-input:focus {
+  border-color: #b35bff;
+  box-shadow: 0 0 4px rgba(91, 43, 224, 0.3);
+}
+
+.custom-btn {
+  background: linear-gradient(135deg, #5b2be0, #ff6ec7);
+  color: #fff;
+  font-weight: 600;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.custom-btn:hover {
+  transform: scale(1.03);
+  background: linear-gradient(135deg, #643be9, #ff4da6);
+}
+
+.custom-btn-outline {
+  background: #fff;
+  border: 2px solid #5b2be0;
+  color: #5b2be0;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.custom-btn-outline:hover {
+  background: #5b2be0;
+  color: #fff;
+}
+
+
+
+/* taski list css*/
+
+
+.tasklist-container {
+  background-color: #f2f3f5;
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2rem 0;
+}
+
+.task-card {
+  background: #ffffff;
+  border: 1px solid #e2e2e2;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.task-card:hover {
+  transform: translateY(-4px);
+}
+
+.task-title {
+  font-weight: 600;
+  color: #333;
+  font-size: 1.25rem;
+}
+
+.priority-tag {
+  display: inline-block;
+  margin-top: 0.6rem;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.priority-tag.high {
+  background: linear-gradient(135deg, #ff4b4b, #ff8a8a);
+}
+
+.priority-tag.medium {
+  background: linear-gradient(135deg, #f9a825, #ffd54f);
+}
+
+.priority-tag.low {
+  background: linear-gradient(135deg, #43a047, #81c784);
+}
+
+.icon-btn {
+  border: none;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1rem;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.delete-btn {
+  background: linear-gradient(135deg, #e53935, #ff5252);
+}
+
+.edit-btn {
+  background: linear-gradient(135deg, #5b2be0, #ff6ec7);
+}
+
+.icon-btn:hover {
+  transform: scale(1.1);
+  opacity: 0.9;
+}
+
+
+
+
